@@ -1,0 +1,3 @@
+VisuAlgo é uma ferramenta educacional interativa desenvolvida para auxiliar estudantes e profissionais a compreenderem estruturas de dados e algoritmos por meio de animações visuais. Concebida em 2011 pelo Dr. Steven Halim, da National University of Singapore (NUS), a plataforma oferece uma ampla gama de visualizações que abrangem desde estruturas de dados básicas até algoritmos avançados.
+
+Graph Online é uma ferramenta interativa baseada na web que permite aos usuários criar, visualizar e analisar grafos de forma intuitiva. A plataforma oferece uma variedade de funcionalidades para manipulação de grafos e aplicação de algoritmos clássicos.

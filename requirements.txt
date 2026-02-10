@@ -1,0 +1,19 @@
+# Core data/analysis
+pandas>=2.0
+numpy>=1.24
+matplotlib>=3.7
+
+# Optimization (Simplex / LP)
+ortools>=9.8
+
+# Graphs/Algorithms (ITU port of Sedgewick/Wayne algs4)
+itu.algs4>=0.2.5
+
+# HTTP (para puxar preços via GraphQL quando você quiser)
+requests>=2.31
+
+# Notebooks (opcional, mas geralmente a turma usa)
+jupyter>=1.0
+ipykernel>=6.25
+# Para lidar com GraphQL (opcional, mas útil)
+gql>=3.0
